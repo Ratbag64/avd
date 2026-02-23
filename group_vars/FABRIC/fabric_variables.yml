@@ -1,0 +1,66 @@
+---
+fabric_name: FABRIC
+eos_designs_documentation:
+  topology_csv: true
+  p2p_links_csv: true
+underlay_routing_protocol: ebgp
+overlay_routing_protocol: ebgp
+aaa_settings:
+  local_users:
+    - name: arista
+      privilege: 15
+      role: network-admin
+      sha512_password: "$6$Enl0WfE32FthwyiJ$yTyGaEJ2uPKLU.F7314YtB7J1jrzrMi7ogXIRTEHQfLdLgKWWmr1UvNlZLN6AyuxET7G5aH3AI9OYRzxVTkB1."
+
+bgp_peer_groups:
+  evpn_overlay_peers:
+    password: Q4fqtbqcZ7oQuKfuWtNGRQ==
+  ipv4_underlay_peers:
+    password: 7x4B4rnJhZB438m9+BrBfQ==
+  mlag_ipv4_underlay_peer:
+    password: 4b21pAdCvWeAqpcKDFMdWw==
+
+p2p_uplinks_mtu: 1500
+
+node_type_keys:
+  - key: l3leaf
+    type: l3leaf
+  - key: spine
+    type: spine
+  - key: borderleaf
+    type: l3leaf
+
+default_interfaces:
+  - types: [spine]
+    platforms: [default]
+    downlink_interfaces: [Ethernet1-16]
+
+  - types: [l3leaf]
+    platforms: [default]
+    uplink_interfaces: [Ethernet1-4]
+
+dns_settings:
+  servers:
+    - ip_address: 192.168.100.1
+
+ntp_settings:
+  server_vrf: use_mgmt_interface_vrf
+  servers:
+    - name: 0.pool.ntp.org
+
+l3_edge:
+  p2p_links_ip_pools:
+    - name: dci_ips
+      ipv4_pool: 10.99.175.0/24
+  p2p_links:
+    - id: 1
+      ip_pool: dci_ips
+      nodes: [dc1-spine1, brdr-leaf1]
+      interfaces: [Ethernet18, Ethernet1]
+      as: [65100, 65000]
+      include_in_underlay_protocol: true
+    - id: 2
+      ip_pool: dci_ips
+      nodes: [dc1-spine2, brdr-leaf1]
+      interfaces: [Ethernet19, Ethernet2]
+      as: [65100, 65000]

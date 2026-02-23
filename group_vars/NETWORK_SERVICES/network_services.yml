@@ -1,0 +1,326 @@
+---
+tenants:
+  - name: TENANT1
+    mac_vrf_vni_base: 10000
+    vrfs:
+
+      - name: VRF18
+        vrf_vni: 18
+        vtep_diagnostic:
+          loopback: 18
+          loopback_ip_range: 10.255.18.0/27
+        svis:
+          - id: 18
+            name: Moter
+            enabled: true
+            ip_address_virtual: 10.175.18.1/24
+
+      - name: VRF20
+        vrf_vni: 20
+        vtep_diagnostic:
+          loopback: 20
+          loopback_ip_range: 10.255.20.0/27
+        svis:
+          - id: 20
+            name: Nimbra
+            enabled: true
+            ip_address_virtual: 10.175.20.1/24
+
+      - name: VRF21
+        vrf_vni: 21
+        vtep_diagnostic:
+          loopback: 21
+          loopback_ip_range: 10.255.21.0/27
+        svis:
+          - id: 21
+            name: Bitfire
+            enabled: true
+            ip_address_virtual: 10.175.21.1/24
+
+      - name: VRF22
+        vrf_vni: 22
+        vtep_diagnostic:
+          loopback: 22
+          loopback_ip_range: 10.255.22.0/27
+        svis:
+          - id: 22
+            name: Matrox
+            enabled: true
+            ip_address_virtual: 10.175.22.1/24
+
+      - name: VRF28
+        vrf_vni: 28
+        vtep_diagnostic:
+          loopback: 28
+          loopback_ip_range: 10.255.28.0/27
+        svis:
+          - id: 28
+            name: Dolphin
+            enabled: true
+            ip_address_virtual: 10.175.28.1/24
+
+      - name: VRF30
+        vrf_vni: 30
+        vtep_diagnostic:
+          loopback: 30
+          loopback_ip_range: 10.255.30.0/27
+        svis:
+          - id: 30
+            name: QC_Station
+            enabled: true
+            ip_address_virtual: 10.175.30.1/24
+
+      - name: VRF31
+        vrf_vni: 31
+        vtep_diagnostic:
+          loopback: 31
+          loopback_ip_range: 10.255.31.0/27
+        svis:
+          - id: 31
+            name: NOC_Station
+            enabled: true
+            ip_address_virtual: 10.175.31.1/24
+
+      - name: VRF32
+        vrf_vni: 32
+        vtep_diagnostic:
+          loopback: 32
+          loopback_ip_range: 10.255.32.0/27
+        svis:
+          - id: 32
+            name: TOC_Station
+            enabled: true
+            ip_address_virtual: 10.175.32.1/24
+
+      - name: VRF33
+        vrf_vni: 33
+        vtep_diagnostic:
+          loopback: 33
+          loopback_ip_range: 10.255.33.0/27
+        svis:
+          - id: 33
+            name: MCR_Station
+            enabled: true
+            ip_address_virtual: 10.175.33.1/24
+
+      - name: VRF50
+        vrf_vni: 50
+        vtep_diagnostic:
+          loopback: 50
+          loopback_ip_range: 10.255.50.0/27
+        svis:
+          - id: 50
+            name: Services
+            enabled: true
+            ip_address_virtual: 10.175.50.1/24
+
+      - name: VRF51
+        vrf_vni: 51
+        vtep_diagnostic:
+          loopback: 51
+          loopback_ip_range: 10.255.51.0/27
+        svis:
+          - id: 51
+            name: OTT_MNT_NET
+            enabled: true
+            ip_address_virtual: 10.175.51.1/24
+
+      - name: VRF52
+        vrf_vni: 52
+        vtep_diagnostic:
+          loopback: 52
+          loopback_ip_range: 10.255.52.0/27
+        svis:
+          - id: 52
+            name: OTT_SPEC_NET
+            enabled: true
+            ip_address_virtual: 10.175.52.1/24
+
+      - name: VRF53
+        vrf_vni: 53
+        vtep_diagnostic:
+          loopback: 53
+          loopback_ip_range: 10.255.53.0/27
+        svis:
+          - id: 53
+            name: OTT_TATA_NET
+            enabled: true
+            ip_address_virtual: 10.175.53.1/24
+
+      - name: VRF54
+        vrf_vni: 54
+        vtep_diagnostic:
+          loopback: 54
+          loopback_ip_range: 10.255.54.0/27
+        svis:
+          - id: 54
+            name: OTT_AWSDX_NET
+            enabled: true
+            ip_address_virtual: 10.175.54.1/24
+
+      - name: VRF55
+        vrf_vni: 55
+        vtep_diagnostic:
+          loopback: 55
+          loopback_ip_range: 10.255.55.0/27
+        svis:
+          - id: 55
+            name: OTT_KVM_NET
+            enabled: true
+            ip_address_virtual: 10.175.55.1/24
+
+      - name: VRF66
+        vrf_vni: 66
+        vtep_diagnostic:
+          loopback: 66
+          loopback_ip_range: 10.255.66.0/27
+        svis:
+          - id: 66
+            name: DMZ
+            enabled: true
+            ip_address_virtual: 10.175.66.1/24
+
+      - name: VRF90
+        vrf_vni: 90
+        vtep_diagnostic:
+          loopback: 90
+          loopback_ip_range: 10.255.90.0/27
+        svis:
+          - id: 90
+            name: Transit
+            enabled: true
+            ip_address_virtual: 10.175.90.1/24
+
+      - name: VRF94
+        vrf_vni: 94
+        vtep_diagnostic:
+          loopback: 94
+          loopback_ip_range: 10.255.94.0/27
+        svis:
+          - id: 94
+            name: Controls
+            enabled: true
+            ip_address_virtual: 10.175.94.1/24
+
+      - name: VRF95
+        vrf_vni: 95
+        vtep_diagnostic:
+          loopback: 95
+          loopback_ip_range: 10.255.95.0/27
+        svis:
+          - id: 95
+            name: Time_Servers
+            enabled: true
+            ip_address_virtual: 10.175.95.1/24
+
+      - name: VRF96
+        vrf_vni: 96
+        vtep_diagnostic:
+          loopback: 96
+          loopback_ip_range: 10.255.96.0/27
+        svis:
+          - id: 96
+            name: Power
+            enabled: true
+            ip_address_virtual: 10.175.96.1/24
+
+      - name: VRF97
+        vrf_vni: 97
+        vtep_diagnostic:
+          loopback: 97
+          loopback_ip_range: 10.255.97.0/27
+        svis:
+          - id: 97
+            name: Environmental
+            enabled: true
+            ip_address_virtual: 10.175.97.1/24
+
+      - name: VRF98
+        vrf_vni: 98
+        vtep_diagnostic:
+          loopback: 98
+          loopback_ip_range: 10.255.98.0/27
+        svis:
+          - id: 98
+            name: iDRAC
+            enabled: true
+            ip_address_virtual: 10.175.98.1/24
+
+      - name: VRF99
+        vrf_vni: 99
+        vtep_diagnostic:
+          loopback: 99
+          loopback_ip_range: 10.255.99.0/27
+        svis:
+          - id: 99
+            name: inband_mgmt
+            enabled: true
+            ip_address_virtual: 10.175.99.1/24
+
+      - name: VRF226
+        vrf_vni: 226
+        vtep_diagnostic:
+          loopback: 226
+          loopback_ip_range: 10.255.226.0/27
+        svis:
+          - id: 226
+            name: KVM
+            enabled: true
+            ip_address_virtual: 10.175.226.1/24
+
+      - name: VRF227
+        vrf_vni: 227
+        vtep_diagnostic:
+          loopback: 227
+          loopback_ip_range: 10.255.227.0/27
+        svis:
+          - id: 227
+            name: Dante
+            enabled: true
+            ip_address_virtual: 10.175.227.1/24
+
+      - name: VRF234
+        vrf_vni: 234
+        vtep_diagnostic:
+          loopback: 234
+          loopback_ip_range: 10.255.234.0/27
+        svis:
+          - id: 234
+            name: GRG_Router
+            enabled: true
+            ip_address_virtual: 10.175.234.1/24
+
+      - name: VRF261
+        vrf_vni: 261
+        vtep_diagnostic:
+          loopback: 261
+          loopback_ip_range: 10.255.239.0/27
+        svis:
+          - id: 261
+            name: Imagine
+            enabled: true
+            ip_address_virtual: 10.175.239.1/24
+          - id: 262
+            name: Imagine_Secondary
+            enabled: true
+            ip_address_virtual: 10.176.240.1/20
+
+
+
+
+
+    l2vlans:
+      #- id:
+      #  name:
+      - id: 192
+        name: OOB_MGMT
+      - id: 666
+        name: Blackhole
+      - id: 3009
+        name: Lumen-DIA
+      - id: 3010
+        name: Tata-DIA
+      - id: 3011
+        name: Spectrum-DIA
+
+

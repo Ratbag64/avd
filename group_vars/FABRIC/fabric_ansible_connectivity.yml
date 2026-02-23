@@ -1,0 +1,10 @@
+---
+ansible_network_os: arista.eos.eos
+ansible_become: true
+ansible_become_method: enable
+ansible_connection: httpapi
+ansible_user: arista
+ansible_password: arista
+ansible_httpapi_use_ssl: true
+ansible_httpapi_validate_certs: false
+ansible_ssh_common_args: '-o StrictHostKeyChecking=no'

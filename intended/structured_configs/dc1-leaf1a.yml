@@ -1,0 +1,1798 @@
+aaa_root:
+  disabled: true
+config_end: true
+enable_password:
+  disabled: true
+ethernet_interfaces:
+- name: Ethernet1
+  description: P2P_dc1-spine1_Ethernet1
+  shutdown: false
+  mtu: 1500
+  ip_address: 10.255.255.1/31
+  metadata:
+    peer: dc1-spine1
+    peer_interface: Ethernet1
+    peer_type: spine
+  switchport:
+    enabled: false
+- name: Ethernet2
+  description: P2P_dc1-spine1_Ethernet2
+  shutdown: false
+  mtu: 1500
+  ip_address: 10.255.255.3/31
+  metadata:
+    peer: dc1-spine1
+    peer_interface: Ethernet2
+    peer_type: spine
+  switchport:
+    enabled: false
+- name: Ethernet3
+  description: P2P_dc1-spine2_Ethernet1
+  shutdown: false
+  mtu: 1500
+  ip_address: 10.255.255.5/31
+  metadata:
+    peer: dc1-spine2
+    peer_interface: Ethernet1
+    peer_type: spine
+  switchport:
+    enabled: false
+- name: Ethernet4
+  description: P2P_dc1-spine2_Ethernet2
+  shutdown: false
+  mtu: 1500
+  ip_address: 10.255.255.7/31
+  metadata:
+    peer: dc1-spine2
+    peer_interface: Ethernet2
+    peer_type: spine
+  switchport:
+    enabled: false
+hostname: dc1-leaf1a
+ip_domain_lookup:
+  source_interfaces:
+  - name: Management1
+    vrf: MGMT
+ip_igmp_snooping:
+  globally_enabled: true
+ip_name_server:
+  vrfs:
+  - name: MGMT
+    servers:
+    - ip_address: 192.168.100.1
+ip_routing: true
+ip_virtual_router_mac_address: 00:1c:73:00:00:99
+local_users:
+- name: arista
+  privilege: 15
+  role: network-admin
+  sha512_password: $6$Enl0WfE32FthwyiJ$yTyGaEJ2uPKLU.F7314YtB7J1jrzrMi7ogXIRTEHQfLdLgKWWmr1UvNlZLN6AyuxET7G5aH3AI9OYRzxVTkB1.
+loopback_interfaces:
+- name: Loopback0
+  description: ROUTER_ID
+  shutdown: false
+  ip_address: 10.255.0.3/32
+- name: Loopback1
+  description: VXLAN_TUNNEL_SOURCE
+  shutdown: false
+  ip_address: 10.255.1.3/32
+- name: Loopback18
+  description: DIAG_VRF_VRF18
+  shutdown: false
+  vrf: VRF18
+  ip_address: 10.255.18.3/32
+- name: Loopback20
+  description: DIAG_VRF_VRF20
+  shutdown: false
+  vrf: VRF20
+  ip_address: 10.255.20.3/32
+- name: Loopback21
+  description: DIAG_VRF_VRF21
+  shutdown: false
+  vrf: VRF21
+  ip_address: 10.255.21.3/32
+- name: Loopback22
+  description: DIAG_VRF_VRF22
+  shutdown: false
+  vrf: VRF22
+  ip_address: 10.255.22.3/32
+- name: Loopback28
+  description: DIAG_VRF_VRF28
+  shutdown: false
+  vrf: VRF28
+  ip_address: 10.255.28.3/32
+- name: Loopback30
+  description: DIAG_VRF_VRF30
+  shutdown: false
+  vrf: VRF30
+  ip_address: 10.255.30.3/32
+- name: Loopback31
+  description: DIAG_VRF_VRF31
+  shutdown: false
+  vrf: VRF31
+  ip_address: 10.255.31.3/32
+- name: Loopback32
+  description: DIAG_VRF_VRF32
+  shutdown: false
+  vrf: VRF32
+  ip_address: 10.255.32.3/32
+- name: Loopback33
+  description: DIAG_VRF_VRF33
+  shutdown: false
+  vrf: VRF33
+  ip_address: 10.255.33.3/32
+- name: Loopback50
+  description: DIAG_VRF_VRF50
+  shutdown: false
+  vrf: VRF50
+  ip_address: 10.255.50.3/32
+- name: Loopback51
+  description: DIAG_VRF_VRF51
+  shutdown: false
+  vrf: VRF51
+  ip_address: 10.255.51.3/32
+- name: Loopback52
+  description: DIAG_VRF_VRF52
+  shutdown: false
+  vrf: VRF52
+  ip_address: 10.255.52.3/32
+- name: Loopback53
+  description: DIAG_VRF_VRF53
+  shutdown: false
+  vrf: VRF53
+  ip_address: 10.255.53.3/32
+- name: Loopback54
+  description: DIAG_VRF_VRF54
+  shutdown: false
+  vrf: VRF54
+  ip_address: 10.255.54.3/32
+- name: Loopback55
+  description: DIAG_VRF_VRF55
+  shutdown: false
+  vrf: VRF55
+  ip_address: 10.255.55.3/32
+- name: Loopback66
+  description: DIAG_VRF_VRF66
+  shutdown: false
+  vrf: VRF66
+  ip_address: 10.255.66.3/32
+- name: Loopback90
+  description: DIAG_VRF_VRF90
+  shutdown: false
+  vrf: VRF90
+  ip_address: 10.255.90.3/32
+- name: Loopback94
+  description: DIAG_VRF_VRF94
+  shutdown: false
+  vrf: VRF94
+  ip_address: 10.255.94.3/32
+- name: Loopback95
+  description: DIAG_VRF_VRF95
+  shutdown: false
+  vrf: VRF95
+  ip_address: 10.255.95.3/32
+- name: Loopback96
+  description: DIAG_VRF_VRF96
+  shutdown: false
+  vrf: VRF96
+  ip_address: 10.255.96.3/32
+- name: Loopback97
+  description: DIAG_VRF_VRF97
+  shutdown: false
+  vrf: VRF97
+  ip_address: 10.255.97.3/32
+- name: Loopback98
+  description: DIAG_VRF_VRF98
+  shutdown: false
+  vrf: VRF98
+  ip_address: 10.255.98.3/32
+- name: Loopback99
+  description: DIAG_VRF_VRF99
+  shutdown: false
+  vrf: VRF99
+  ip_address: 10.255.99.3/32
+- name: Loopback226
+  description: DIAG_VRF_VRF226
+  shutdown: false
+  vrf: VRF226
+  ip_address: 10.255.226.3/32
+- name: Loopback227
+  description: DIAG_VRF_VRF227
+  shutdown: false
+  vrf: VRF227
+  ip_address: 10.255.227.3/32
+- name: Loopback234
+  description: DIAG_VRF_VRF234
+  shutdown: false
+  vrf: VRF234
+  ip_address: 10.255.234.3/32
+- name: Loopback261
+  description: DIAG_VRF_VRF261
+  shutdown: false
+  vrf: VRF261
+  ip_address: 10.255.239.3/32
+management_api_http:
+  enable_https: true
+  enable_vrfs:
+  - name: MGMT
+management_interfaces:
+- name: Management1
+  description: OOB_MANAGEMENT
+  shutdown: false
+  vrf: MGMT
+  ip_address: 192.168.100.7/24
+  type: oob
+  gateway: 192.168.100.1
+metadata:
+  is_deployed: true
+  platform: vEOS-lab
+  fabric_name: FABRIC
+  validate_hardware:
+    enabled: false
+ntp:
+  local_interface:
+    name: Management1
+    vrf: MGMT
+  servers:
+  - name: 0.pool.ntp.org
+    preferred: true
+  vrf: MGMT
+prefix_lists:
+- name: PL-LOOPBACKS-EVPN-OVERLAY
+  sequence_numbers:
+  - sequence: 10
+    action: permit 10.255.0.0/27 eq 32
+  - sequence: 20
+    action: permit 10.255.1.0/27 eq 32
+route_maps:
+- name: RM-CONN-2-BGP
+  sequence_numbers:
+  - sequence: 10
+    type: permit
+    match:
+    - ip address prefix-list PL-LOOPBACKS-EVPN-OVERLAY
+router_bfd:
+  multihop:
+    interval: 300
+    min_rx: 300
+    multiplier: 3
+router_bgp:
+  as: '65101'
+  router_id: 10.255.0.3
+  maximum_paths:
+    paths: 4
+  bgp:
+    default:
+      ipv4_unicast: false
+  peer_groups:
+  - name: IPv4-UNDERLAY-PEERS
+    metadata:
+      type: ipv4
+    password: 7x4B4rnJhZB438m9+BrBfQ==
+    send_community: all
+    maximum_routes: 256000
+  - name: EVPN-OVERLAY-PEERS
+    metadata:
+      type: evpn
+    update_source: Loopback0
+    bfd: true
+    ebgp_multihop: 3
+    password: Q4fqtbqcZ7oQuKfuWtNGRQ==
+    send_community: all
+    maximum_routes: 0
+  neighbors:
+  - ip_address: 10.255.255.0
+    peer_group: IPv4-UNDERLAY-PEERS
+    remote_as: '65100'
+    metadata:
+      peer: dc1-spine1
+    description: dc1-spine1_Ethernet1
+  - ip_address: 10.255.255.2
+    peer_group: IPv4-UNDERLAY-PEERS
+    remote_as: '65100'
+    metadata:
+      peer: dc1-spine1
+    description: dc1-spine1_Ethernet2
+  - ip_address: 10.255.255.4
+    peer_group: IPv4-UNDERLAY-PEERS
+    remote_as: '65100'
+    metadata:
+      peer: dc1-spine2
+    description: dc1-spine2_Ethernet1
+  - ip_address: 10.255.255.6
+    peer_group: IPv4-UNDERLAY-PEERS
+    remote_as: '65100'
+    metadata:
+      peer: dc1-spine2
+    description: dc1-spine2_Ethernet2
+  - ip_address: 10.255.0.1
+    peer_group: EVPN-OVERLAY-PEERS
+    remote_as: '65100'
+    metadata:
+      peer: dc1-spine1
+    description: dc1-spine1_Loopback0
+  - ip_address: 10.255.0.2
+    peer_group: EVPN-OVERLAY-PEERS
+    remote_as: '65100'
+    metadata:
+      peer: dc1-spine2
+    description: dc1-spine2_Loopback0
+  redistribute:
+    connected:
+      enabled: true
+      route_map: RM-CONN-2-BGP
+  vlans:
+  - id: 18
+    metadata:
+      tenants:
+      - TENANT1
+    rd: 10.255.0.3:10018
+    route_targets:
+      both:
+      - 10018:10018
+    redistribute_routes:
+    - learned
+  - id: 20
+    metadata:
+      tenants:
+      - TENANT1
+    rd: 10.255.0.3:10020
+    route_targets:
+      both:
+      - 10020:10020
+    redistribute_routes:
+    - learned
+  - id: 21
+    metadata:
+      tenants:
+      - TENANT1
+    rd: 10.255.0.3:10021
+    route_targets:
+      both:
+      - 10021:10021
+    redistribute_routes:
+    - learned
+  - id: 22
+    metadata:
+      tenants:
+      - TENANT1
+    rd: 10.255.0.3:10022
+    route_targets:
+      both:
+      - 10022:10022
+    redistribute_routes:
+    - learned
+  - id: 28
+    metadata:
+      tenants:
+      - TENANT1
+    rd: 10.255.0.3:10028
+    route_targets:
+      both:
+      - 10028:10028
+    redistribute_routes:
+    - learned
+  - id: 30
+    metadata:
+      tenants:
+      - TENANT1
+    rd: 10.255.0.3:10030
+    route_targets:
+      both:
+      - 10030:10030
+    redistribute_routes:
+    - learned
+  - id: 31
+    metadata:
+      tenants:
+      - TENANT1
+    rd: 10.255.0.3:10031
+    route_targets:
+      both:
+      - 10031:10031
+    redistribute_routes:
+    - learned
+  - id: 32
+    metadata:
+      tenants:
+      - TENANT1
+    rd: 10.255.0.3:10032
+    route_targets:
+      both:
+      - 10032:10032
+    redistribute_routes:
+    - learned
+  - id: 33
+    metadata:
+      tenants:
+      - TENANT1
+    rd: 10.255.0.3:10033
+    route_targets:
+      both:
+      - 10033:10033
+    redistribute_routes:
+    - learned
+  - id: 50
+    metadata:
+      tenants:
+      - TENANT1
+    rd: 10.255.0.3:10050
+    route_targets:
+      both:
+      - 10050:10050
+    redistribute_routes:
+    - learned
+  - id: 51
+    metadata:
+      tenants:
+      - TENANT1
+    rd: 10.255.0.3:10051
+    route_targets:
+      both:
+      - 10051:10051
+    redistribute_routes:
+    - learned
+  - id: 52
+    metadata:
+      tenants:
+      - TENANT1
+    rd: 10.255.0.3:10052
+    route_targets:
+      both:
+      - 10052:10052
+    redistribute_routes:
+    - learned
+  - id: 53
+    metadata:
+      tenants:
+      - TENANT1
+    rd: 10.255.0.3:10053
+    route_targets:
+      both:
+      - 10053:10053
+    redistribute_routes:
+    - learned
+  - id: 54
+    metadata:
+      tenants:
+      - TENANT1
+    rd: 10.255.0.3:10054
+    route_targets:
+      both:
+      - 10054:10054
+    redistribute_routes:
+    - learned
+  - id: 55
+    metadata:
+      tenants:
+      - TENANT1
+    rd: 10.255.0.3:10055
+    route_targets:
+      both:
+      - 10055:10055
+    redistribute_routes:
+    - learned
+  - id: 66
+    metadata:
+      tenants:
+      - TENANT1
+    rd: 10.255.0.3:10066
+    route_targets:
+      both:
+      - 10066:10066
+    redistribute_routes:
+    - learned
+  - id: 90
+    metadata:
+      tenants:
+      - TENANT1
+    rd: 10.255.0.3:10090
+    route_targets:
+      both:
+      - 10090:10090
+    redistribute_routes:
+    - learned
+  - id: 94
+    metadata:
+      tenants:
+      - TENANT1
+    rd: 10.255.0.3:10094
+    route_targets:
+      both:
+      - 10094:10094
+    redistribute_routes:
+    - learned
+  - id: 95
+    metadata:
+      tenants:
+      - TENANT1
+    rd: 10.255.0.3:10095
+    route_targets:
+      both:
+      - 10095:10095
+    redistribute_routes:
+    - learned
+  - id: 96
+    metadata:
+      tenants:
+      - TENANT1
+    rd: 10.255.0.3:10096
+    route_targets:
+      both:
+      - 10096:10096
+    redistribute_routes:
+    - learned
+  - id: 97
+    metadata:
+      tenants:
+      - TENANT1
+    rd: 10.255.0.3:10097
+    route_targets:
+      both:
+      - 10097:10097
+    redistribute_routes:
+    - learned
+  - id: 98
+    metadata:
+      tenants:
+      - TENANT1
+    rd: 10.255.0.3:10098
+    route_targets:
+      both:
+      - 10098:10098
+    redistribute_routes:
+    - learned
+  - id: 99
+    metadata:
+      tenants:
+      - TENANT1
+    rd: 10.255.0.3:10099
+    route_targets:
+      both:
+      - 10099:10099
+    redistribute_routes:
+    - learned
+  - id: 226
+    metadata:
+      tenants:
+      - TENANT1
+    rd: 10.255.0.3:10226
+    route_targets:
+      both:
+      - 10226:10226
+    redistribute_routes:
+    - learned
+  - id: 227
+    metadata:
+      tenants:
+      - TENANT1
+    rd: 10.255.0.3:10227
+    route_targets:
+      both:
+      - 10227:10227
+    redistribute_routes:
+    - learned
+  - id: 234
+    metadata:
+      tenants:
+      - TENANT1
+    rd: 10.255.0.3:10234
+    route_targets:
+      both:
+      - 10234:10234
+    redistribute_routes:
+    - learned
+  - id: 261
+    metadata:
+      tenants:
+      - TENANT1
+    rd: 10.255.0.3:10261
+    route_targets:
+      both:
+      - 10261:10261
+    redistribute_routes:
+    - learned
+  - id: 262
+    metadata:
+      tenants:
+      - TENANT1
+    rd: 10.255.0.3:10262
+    route_targets:
+      both:
+      - 10262:10262
+    redistribute_routes:
+    - learned
+  - id: 666
+    metadata:
+      tenants:
+      - TENANT1
+    rd: 10.255.0.3:10666
+    route_targets:
+      both:
+      - 10666:10666
+    redistribute_routes:
+    - learned
+  - id: 3009
+    metadata:
+      tenants:
+      - TENANT1
+    rd: 10.255.0.3:13009
+    route_targets:
+      both:
+      - 13009:13009
+    redistribute_routes:
+    - learned
+  - id: 192
+    metadata:
+      tenants:
+      - TENANT1
+    rd: 10.255.0.3:10192
+    route_targets:
+      both:
+      - 10192:10192
+    redistribute_routes:
+    - learned
+  - id: 3011
+    metadata:
+      tenants:
+      - TENANT1
+    rd: 10.255.0.3:13011
+    route_targets:
+      both:
+      - 13011:13011
+    redistribute_routes:
+    - learned
+  - id: 3010
+    metadata:
+      tenants:
+      - TENANT1
+    rd: 10.255.0.3:13010
+    route_targets:
+      both:
+      - 13010:13010
+    redistribute_routes:
+    - learned
+  address_family_evpn:
+    peer_groups:
+    - name: EVPN-OVERLAY-PEERS
+      activate: true
+  address_family_ipv4:
+    peer_groups:
+    - name: IPv4-UNDERLAY-PEERS
+      activate: true
+    - name: EVPN-OVERLAY-PEERS
+      activate: false
+  vrfs:
+  - name: VRF18
+    rd: 10.255.0.3:18
+    route_targets:
+      import:
+      - address_family: evpn
+        route_targets:
+        - '18:18'
+      export:
+      - address_family: evpn
+        route_targets:
+        - '18:18'
+    router_id: 10.255.0.3
+    redistribute:
+      connected:
+        enabled: true
+  - name: VRF20
+    rd: 10.255.0.3:20
+    route_targets:
+      import:
+      - address_family: evpn
+        route_targets:
+        - '20:20'
+      export:
+      - address_family: evpn
+        route_targets:
+        - '20:20'
+    router_id: 10.255.0.3
+    redistribute:
+      connected:
+        enabled: true
+  - name: VRF21
+    rd: 10.255.0.3:21
+    route_targets:
+      import:
+      - address_family: evpn
+        route_targets:
+        - '21:21'
+      export:
+      - address_family: evpn
+        route_targets:
+        - '21:21'
+    router_id: 10.255.0.3
+    redistribute:
+      connected:
+        enabled: true
+  - name: VRF22
+    rd: 10.255.0.3:22
+    route_targets:
+      import:
+      - address_family: evpn
+        route_targets:
+        - '22:22'
+      export:
+      - address_family: evpn
+        route_targets:
+        - '22:22'
+    router_id: 10.255.0.3
+    redistribute:
+      connected:
+        enabled: true
+  - name: VRF28
+    rd: 10.255.0.3:28
+    route_targets:
+      import:
+      - address_family: evpn
+        route_targets:
+        - '28:28'
+      export:
+      - address_family: evpn
+        route_targets:
+        - '28:28'
+    router_id: 10.255.0.3
+    redistribute:
+      connected:
+        enabled: true
+  - name: VRF30
+    rd: 10.255.0.3:30
+    route_targets:
+      import:
+      - address_family: evpn
+        route_targets:
+        - '30:30'
+      export:
+      - address_family: evpn
+        route_targets:
+        - '30:30'
+    router_id: 10.255.0.3
+    redistribute:
+      connected:
+        enabled: true
+  - name: VRF31
+    rd: 10.255.0.3:31
+    route_targets:
+      import:
+      - address_family: evpn
+        route_targets:
+        - '31:31'
+      export:
+      - address_family: evpn
+        route_targets:
+        - '31:31'
+    router_id: 10.255.0.3
+    redistribute:
+      connected:
+        enabled: true
+  - name: VRF32
+    rd: 10.255.0.3:32
+    route_targets:
+      import:
+      - address_family: evpn
+        route_targets:
+        - '32:32'
+      export:
+      - address_family: evpn
+        route_targets:
+        - '32:32'
+    router_id: 10.255.0.3
+    redistribute:
+      connected:
+        enabled: true
+  - name: VRF33
+    rd: 10.255.0.3:33
+    route_targets:
+      import:
+      - address_family: evpn
+        route_targets:
+        - '33:33'
+      export:
+      - address_family: evpn
+        route_targets:
+        - '33:33'
+    router_id: 10.255.0.3
+    redistribute:
+      connected:
+        enabled: true
+  - name: VRF50
+    rd: 10.255.0.3:50
+    route_targets:
+      import:
+      - address_family: evpn
+        route_targets:
+        - '50:50'
+      export:
+      - address_family: evpn
+        route_targets:
+        - '50:50'
+    router_id: 10.255.0.3
+    redistribute:
+      connected:
+        enabled: true
+  - name: VRF51
+    rd: 10.255.0.3:51
+    route_targets:
+      import:
+      - address_family: evpn
+        route_targets:
+        - '51:51'
+      export:
+      - address_family: evpn
+        route_targets:
+        - '51:51'
+    router_id: 10.255.0.3
+    redistribute:
+      connected:
+        enabled: true
+  - name: VRF52
+    rd: 10.255.0.3:52
+    route_targets:
+      import:
+      - address_family: evpn
+        route_targets:
+        - '52:52'
+      export:
+      - address_family: evpn
+        route_targets:
+        - '52:52'
+    router_id: 10.255.0.3
+    redistribute:
+      connected:
+        enabled: true
+  - name: VRF53
+    rd: 10.255.0.3:53
+    route_targets:
+      import:
+      - address_family: evpn
+        route_targets:
+        - '53:53'
+      export:
+      - address_family: evpn
+        route_targets:
+        - '53:53'
+    router_id: 10.255.0.3
+    redistribute:
+      connected:
+        enabled: true
+  - name: VRF54
+    rd: 10.255.0.3:54
+    route_targets:
+      import:
+      - address_family: evpn
+        route_targets:
+        - '54:54'
+      export:
+      - address_family: evpn
+        route_targets:
+        - '54:54'
+    router_id: 10.255.0.3
+    redistribute:
+      connected:
+        enabled: true
+  - name: VRF55
+    rd: 10.255.0.3:55
+    route_targets:
+      import:
+      - address_family: evpn
+        route_targets:
+        - '55:55'
+      export:
+      - address_family: evpn
+        route_targets:
+        - '55:55'
+    router_id: 10.255.0.3
+    redistribute:
+      connected:
+        enabled: true
+  - name: VRF66
+    rd: 10.255.0.3:66
+    route_targets:
+      import:
+      - address_family: evpn
+        route_targets:
+        - 66:66
+      export:
+      - address_family: evpn
+        route_targets:
+        - 66:66
+    router_id: 10.255.0.3
+    redistribute:
+      connected:
+        enabled: true
+  - name: VRF90
+    rd: 10.255.0.3:90
+    route_targets:
+      import:
+      - address_family: evpn
+        route_targets:
+        - 90:90
+      export:
+      - address_family: evpn
+        route_targets:
+        - 90:90
+    router_id: 10.255.0.3
+    redistribute:
+      connected:
+        enabled: true
+  - name: VRF94
+    rd: 10.255.0.3:94
+    route_targets:
+      import:
+      - address_family: evpn
+        route_targets:
+        - 94:94
+      export:
+      - address_family: evpn
+        route_targets:
+        - 94:94
+    router_id: 10.255.0.3
+    redistribute:
+      connected:
+        enabled: true
+  - name: VRF95
+    rd: 10.255.0.3:95
+    route_targets:
+      import:
+      - address_family: evpn
+        route_targets:
+        - 95:95
+      export:
+      - address_family: evpn
+        route_targets:
+        - 95:95
+    router_id: 10.255.0.3
+    redistribute:
+      connected:
+        enabled: true
+  - name: VRF96
+    rd: 10.255.0.3:96
+    route_targets:
+      import:
+      - address_family: evpn
+        route_targets:
+        - 96:96
+      export:
+      - address_family: evpn
+        route_targets:
+        - 96:96
+    router_id: 10.255.0.3
+    redistribute:
+      connected:
+        enabled: true
+  - name: VRF97
+    rd: 10.255.0.3:97
+    route_targets:
+      import:
+      - address_family: evpn
+        route_targets:
+        - 97:97
+      export:
+      - address_family: evpn
+        route_targets:
+        - 97:97
+    router_id: 10.255.0.3
+    redistribute:
+      connected:
+        enabled: true
+  - name: VRF98
+    rd: 10.255.0.3:98
+    route_targets:
+      import:
+      - address_family: evpn
+        route_targets:
+        - 98:98
+      export:
+      - address_family: evpn
+        route_targets:
+        - 98:98
+    router_id: 10.255.0.3
+    redistribute:
+      connected:
+        enabled: true
+  - name: VRF99
+    rd: 10.255.0.3:99
+    route_targets:
+      import:
+      - address_family: evpn
+        route_targets:
+        - 99:99
+      export:
+      - address_family: evpn
+        route_targets:
+        - 99:99
+    router_id: 10.255.0.3
+    redistribute:
+      connected:
+        enabled: true
+  - name: VRF226
+    rd: 10.255.0.3:226
+    route_targets:
+      import:
+      - address_family: evpn
+        route_targets:
+        - 226:226
+      export:
+      - address_family: evpn
+        route_targets:
+        - 226:226
+    router_id: 10.255.0.3
+    redistribute:
+      connected:
+        enabled: true
+  - name: VRF227
+    rd: 10.255.0.3:227
+    route_targets:
+      import:
+      - address_family: evpn
+        route_targets:
+        - 227:227
+      export:
+      - address_family: evpn
+        route_targets:
+        - 227:227
+    router_id: 10.255.0.3
+    redistribute:
+      connected:
+        enabled: true
+  - name: VRF234
+    rd: 10.255.0.3:234
+    route_targets:
+      import:
+      - address_family: evpn
+        route_targets:
+        - 234:234
+      export:
+      - address_family: evpn
+        route_targets:
+        - 234:234
+    router_id: 10.255.0.3
+    redistribute:
+      connected:
+        enabled: true
+  - name: VRF261
+    rd: 10.255.0.3:261
+    route_targets:
+      import:
+      - address_family: evpn
+        route_targets:
+        - 261:261
+      export:
+      - address_family: evpn
+        route_targets:
+        - 261:261
+    router_id: 10.255.0.3
+    redistribute:
+      connected:
+        enabled: true
+service_routing_protocols_model: multi-agent
+spanning_tree:
+  mode: mstp
+  mst_instances:
+  - id: '0'
+    priority: 4096
+static_routes:
+- vrf: MGMT
+  prefix: 0.0.0.0/0
+  next_hop: 192.168.100.1
+transceiver_qsfp_default_mode_4x10: true
+virtual_source_nat_vrfs:
+- name: VRF18
+  ip_address: 10.255.18.3
+- name: VRF20
+  ip_address: 10.255.20.3
+- name: VRF21
+  ip_address: 10.255.21.3
+- name: VRF22
+  ip_address: 10.255.22.3
+- name: VRF28
+  ip_address: 10.255.28.3
+- name: VRF30
+  ip_address: 10.255.30.3
+- name: VRF31
+  ip_address: 10.255.31.3
+- name: VRF32
+  ip_address: 10.255.32.3
+- name: VRF33
+  ip_address: 10.255.33.3
+- name: VRF50
+  ip_address: 10.255.50.3
+- name: VRF51
+  ip_address: 10.255.51.3
+- name: VRF52
+  ip_address: 10.255.52.3
+- name: VRF53
+  ip_address: 10.255.53.3
+- name: VRF54
+  ip_address: 10.255.54.3
+- name: VRF55
+  ip_address: 10.255.55.3
+- name: VRF66
+  ip_address: 10.255.66.3
+- name: VRF90
+  ip_address: 10.255.90.3
+- name: VRF94
+  ip_address: 10.255.94.3
+- name: VRF95
+  ip_address: 10.255.95.3
+- name: VRF96
+  ip_address: 10.255.96.3
+- name: VRF97
+  ip_address: 10.255.97.3
+- name: VRF98
+  ip_address: 10.255.98.3
+- name: VRF99
+  ip_address: 10.255.99.3
+- name: VRF226
+  ip_address: 10.255.226.3
+- name: VRF227
+  ip_address: 10.255.227.3
+- name: VRF234
+  ip_address: 10.255.234.3
+- name: VRF261
+  ip_address: 10.255.239.3
+vlan_interfaces:
+- name: Vlan18
+  description: Moter
+  shutdown: false
+  vrf: VRF18
+  ip_address_virtual: 10.175.18.1/24
+  metadata:
+    tenants:
+    - TENANT1
+- name: Vlan20
+  description: Nimbra
+  shutdown: false
+  vrf: VRF20
+  ip_address_virtual: 10.175.20.1/24
+  metadata:
+    tenants:
+    - TENANT1
+- name: Vlan21
+  description: Bitfire
+  shutdown: false
+  vrf: VRF21
+  ip_address_virtual: 10.175.21.1/24
+  metadata:
+    tenants:
+    - TENANT1
+- name: Vlan22
+  description: Matrox
+  shutdown: false
+  vrf: VRF22
+  ip_address_virtual: 10.175.22.1/24
+  metadata:
+    tenants:
+    - TENANT1
+- name: Vlan28
+  description: Dolphin
+  shutdown: false
+  vrf: VRF28
+  ip_address_virtual: 10.175.28.1/24
+  metadata:
+    tenants:
+    - TENANT1
+- name: Vlan30
+  description: QC_Station
+  shutdown: false
+  vrf: VRF30
+  ip_address_virtual: 10.175.30.1/24
+  metadata:
+    tenants:
+    - TENANT1
+- name: Vlan31
+  description: NOC_Station
+  shutdown: false
+  vrf: VRF31
+  ip_address_virtual: 10.175.31.1/24
+  metadata:
+    tenants:
+    - TENANT1
+- name: Vlan32
+  description: TOC_Station
+  shutdown: false
+  vrf: VRF32
+  ip_address_virtual: 10.175.32.1/24
+  metadata:
+    tenants:
+    - TENANT1
+- name: Vlan33
+  description: MCR_Station
+  shutdown: false
+  vrf: VRF33
+  ip_address_virtual: 10.175.33.1/24
+  metadata:
+    tenants:
+    - TENANT1
+- name: Vlan50
+  description: Services
+  shutdown: false
+  vrf: VRF50
+  ip_address_virtual: 10.175.50.1/24
+  metadata:
+    tenants:
+    - TENANT1
+- name: Vlan51
+  description: OTT_MNT_NET
+  shutdown: false
+  vrf: VRF51
+  ip_address_virtual: 10.175.51.1/24
+  metadata:
+    tenants:
+    - TENANT1
+- name: Vlan52
+  description: OTT_SPEC_NET
+  shutdown: false
+  vrf: VRF52
+  ip_address_virtual: 10.175.52.1/24
+  metadata:
+    tenants:
+    - TENANT1
+- name: Vlan53
+  description: OTT_TATA_NET
+  shutdown: false
+  vrf: VRF53
+  ip_address_virtual: 10.175.53.1/24
+  metadata:
+    tenants:
+    - TENANT1
+- name: Vlan54
+  description: OTT_AWSDX_NET
+  shutdown: false
+  vrf: VRF54
+  ip_address_virtual: 10.175.54.1/24
+  metadata:
+    tenants:
+    - TENANT1
+- name: Vlan55
+  description: OTT_KVM_NET
+  shutdown: false
+  vrf: VRF55
+  ip_address_virtual: 10.175.55.1/24
+  metadata:
+    tenants:
+    - TENANT1
+- name: Vlan66
+  description: DMZ
+  shutdown: false
+  vrf: VRF66
+  ip_address_virtual: 10.175.66.1/24
+  metadata:
+    tenants:
+    - TENANT1
+- name: Vlan90
+  description: Transit
+  shutdown: false
+  vrf: VRF90
+  ip_address_virtual: 10.175.90.1/24
+  metadata:
+    tenants:
+    - TENANT1
+- name: Vlan94
+  description: Controls
+  shutdown: false
+  vrf: VRF94
+  ip_address_virtual: 10.175.94.1/24
+  metadata:
+    tenants:
+    - TENANT1
+- name: Vlan95
+  description: Time_Servers
+  shutdown: false
+  vrf: VRF95
+  ip_address_virtual: 10.175.95.1/24
+  metadata:
+    tenants:
+    - TENANT1
+- name: Vlan96
+  description: Power
+  shutdown: false
+  vrf: VRF96
+  ip_address_virtual: 10.175.96.1/24
+  metadata:
+    tenants:
+    - TENANT1
+- name: Vlan97
+  description: Environmental
+  shutdown: false
+  vrf: VRF97
+  ip_address_virtual: 10.175.97.1/24
+  metadata:
+    tenants:
+    - TENANT1
+- name: Vlan98
+  description: iDRAC
+  shutdown: false
+  vrf: VRF98
+  ip_address_virtual: 10.175.98.1/24
+  metadata:
+    tenants:
+    - TENANT1
+- name: Vlan99
+  description: inband_mgmt
+  shutdown: false
+  vrf: VRF99
+  ip_address_virtual: 10.175.99.1/24
+  metadata:
+    tenants:
+    - TENANT1
+- name: Vlan226
+  description: KVM
+  shutdown: false
+  vrf: VRF226
+  ip_address_virtual: 10.175.226.1/24
+  metadata:
+    tenants:
+    - TENANT1
+- name: Vlan227
+  description: Dante
+  shutdown: false
+  vrf: VRF227
+  ip_address_virtual: 10.175.227.1/24
+  metadata:
+    tenants:
+    - TENANT1
+- name: Vlan234
+  description: GRG_Router
+  shutdown: false
+  vrf: VRF234
+  ip_address_virtual: 10.175.234.1/24
+  metadata:
+    tenants:
+    - TENANT1
+- name: Vlan261
+  description: Imagine
+  shutdown: false
+  vrf: VRF261
+  ip_address_virtual: 10.175.239.1/24
+  metadata:
+    tenants:
+    - TENANT1
+- name: Vlan262
+  description: Imagine_Secondary
+  shutdown: false
+  vrf: VRF261
+  ip_address_virtual: 10.176.240.1/20
+  metadata:
+    tenants:
+    - TENANT1
+vlan_internal_order:
+  allocation: ascending
+  range:
+    beginning: 1006
+    ending: 1199
+vlans:
+- id: 18
+  name: Moter
+  metadata:
+    tenants:
+    - TENANT1
+- id: 20
+  name: Nimbra
+  metadata:
+    tenants:
+    - TENANT1
+- id: 21
+  name: Bitfire
+  metadata:
+    tenants:
+    - TENANT1
+- id: 22
+  name: Matrox
+  metadata:
+    tenants:
+    - TENANT1
+- id: 28
+  name: Dolphin
+  metadata:
+    tenants:
+    - TENANT1
+- id: 30
+  name: QC_Station
+  metadata:
+    tenants:
+    - TENANT1
+- id: 31
+  name: NOC_Station
+  metadata:
+    tenants:
+    - TENANT1
+- id: 32
+  name: TOC_Station
+  metadata:
+    tenants:
+    - TENANT1
+- id: 33
+  name: MCR_Station
+  metadata:
+    tenants:
+    - TENANT1
+- id: 50
+  name: Services
+  metadata:
+    tenants:
+    - TENANT1
+- id: 51
+  name: OTT_MNT_NET
+  metadata:
+    tenants:
+    - TENANT1
+- id: 52
+  name: OTT_SPEC_NET
+  metadata:
+    tenants:
+    - TENANT1
+- id: 53
+  name: OTT_TATA_NET
+  metadata:
+    tenants:
+    - TENANT1
+- id: 54
+  name: OTT_AWSDX_NET
+  metadata:
+    tenants:
+    - TENANT1
+- id: 55
+  name: OTT_KVM_NET
+  metadata:
+    tenants:
+    - TENANT1
+- id: 66
+  name: DMZ
+  metadata:
+    tenants:
+    - TENANT1
+- id: 90
+  name: Transit
+  metadata:
+    tenants:
+    - TENANT1
+- id: 94
+  name: Controls
+  metadata:
+    tenants:
+    - TENANT1
+- id: 95
+  name: Time_Servers
+  metadata:
+    tenants:
+    - TENANT1
+- id: 96
+  name: Power
+  metadata:
+    tenants:
+    - TENANT1
+- id: 97
+  name: Environmental
+  metadata:
+    tenants:
+    - TENANT1
+- id: 98
+  name: iDRAC
+  metadata:
+    tenants:
+    - TENANT1
+- id: 99
+  name: inband_mgmt
+  metadata:
+    tenants:
+    - TENANT1
+- id: 226
+  name: KVM
+  metadata:
+    tenants:
+    - TENANT1
+- id: 227
+  name: Dante
+  metadata:
+    tenants:
+    - TENANT1
+- id: 234
+  name: GRG_Router
+  metadata:
+    tenants:
+    - TENANT1
+- id: 261
+  name: Imagine
+  metadata:
+    tenants:
+    - TENANT1
+- id: 262
+  name: Imagine_Secondary
+  metadata:
+    tenants:
+    - TENANT1
+- id: 192
+  name: OOB_MGMT
+  metadata:
+    tenants:
+    - TENANT1
+- id: 666
+  name: Blackhole
+  metadata:
+    tenants:
+    - TENANT1
+- id: 3009
+  name: Lumen-DIA
+  metadata:
+    tenants:
+    - TENANT1
+- id: 3010
+  name: Tata-DIA
+  metadata:
+    tenants:
+    - TENANT1
+- id: 3011
+  name: Spectrum-DIA
+  metadata:
+    tenants:
+    - TENANT1
+vrfs:
+- name: MGMT
+  ip_routing: false
+- name: VRF18
+  ip_routing: true
+  metadata:
+    tenants:
+    - TENANT1
+- name: VRF20
+  ip_routing: true
+  metadata:
+    tenants:
+    - TENANT1
+- name: VRF21
+  ip_routing: true
+  metadata:
+    tenants:
+    - TENANT1
+- name: VRF22
+  ip_routing: true
+  metadata:
+    tenants:
+    - TENANT1
+- name: VRF28
+  ip_routing: true
+  metadata:
+    tenants:
+    - TENANT1
+- name: VRF30
+  ip_routing: true
+  metadata:
+    tenants:
+    - TENANT1
+- name: VRF31
+  ip_routing: true
+  metadata:
+    tenants:
+    - TENANT1
+- name: VRF32
+  ip_routing: true
+  metadata:
+    tenants:
+    - TENANT1
+- name: VRF33
+  ip_routing: true
+  metadata:
+    tenants:
+    - TENANT1
+- name: VRF50
+  ip_routing: true
+  metadata:
+    tenants:
+    - TENANT1
+- name: VRF51
+  ip_routing: true
+  metadata:
+    tenants:
+    - TENANT1
+- name: VRF52
+  ip_routing: true
+  metadata:
+    tenants:
+    - TENANT1
+- name: VRF53
+  ip_routing: true
+  metadata:
+    tenants:
+    - TENANT1
+- name: VRF54
+  ip_routing: true
+  metadata:
+    tenants:
+    - TENANT1
+- name: VRF55
+  ip_routing: true
+  metadata:
+    tenants:
+    - TENANT1
+- name: VRF66
+  ip_routing: true
+  metadata:
+    tenants:
+    - TENANT1
+- name: VRF90
+  ip_routing: true
+  metadata:
+    tenants:
+    - TENANT1
+- name: VRF94
+  ip_routing: true
+  metadata:
+    tenants:
+    - TENANT1
+- name: VRF95
+  ip_routing: true
+  metadata:
+    tenants:
+    - TENANT1
+- name: VRF96
+  ip_routing: true
+  metadata:
+    tenants:
+    - TENANT1
+- name: VRF97
+  ip_routing: true
+  metadata:
+    tenants:
+    - TENANT1
+- name: VRF98
+  ip_routing: true
+  metadata:
+    tenants:
+    - TENANT1
+- name: VRF99
+  ip_routing: true
+  metadata:
+    tenants:
+    - TENANT1
+- name: VRF226
+  ip_routing: true
+  metadata:
+    tenants:
+    - TENANT1
+- name: VRF227
+  ip_routing: true
+  metadata:
+    tenants:
+    - TENANT1
+- name: VRF234
+  ip_routing: true
+  metadata:
+    tenants:
+    - TENANT1
+- name: VRF261
+  ip_routing: true
+  metadata:
+    tenants:
+    - TENANT1
+vxlan_interface:
+  vxlan1:
+    description: dc1-leaf1a_VTEP
+    vxlan:
+      source_interface: Loopback1
+      udp_port: 4789
+      vlans:
+      - id: 18
+        vni: 10018
+      - id: 20
+        vni: 10020
+      - id: 21
+        vni: 10021
+      - id: 22
+        vni: 10022
+      - id: 28
+        vni: 10028
+      - id: 30
+        vni: 10030
+      - id: 31
+        vni: 10031
+      - id: 32
+        vni: 10032
+      - id: 33
+        vni: 10033
+      - id: 50
+        vni: 10050
+      - id: 51
+        vni: 10051
+      - id: 52
+        vni: 10052
+      - id: 53
+        vni: 10053
+      - id: 54
+        vni: 10054
+      - id: 55
+        vni: 10055
+      - id: 66
+        vni: 10066
+      - id: 90
+        vni: 10090
+      - id: 94
+        vni: 10094
+      - id: 95
+        vni: 10095
+      - id: 96
+        vni: 10096
+      - id: 97
+        vni: 10097
+      - id: 98
+        vni: 10098
+      - id: 99
+        vni: 10099
+      - id: 226
+        vni: 10226
+      - id: 227
+        vni: 10227
+      - id: 234
+        vni: 10234
+      - id: 261
+        vni: 10261
+      - id: 262
+        vni: 10262
+      - id: 192
+        vni: 10192
+      - id: 666
+        vni: 10666
+      - id: 3009
+        vni: 13009
+      - id: 3010
+        vni: 13010
+      - id: 3011
+        vni: 13011
+      vrfs:
+      - name: VRF18
+        vni: 18
+      - name: VRF20
+        vni: 20
+      - name: VRF21
+        vni: 21
+      - name: VRF22
+        vni: 22
+      - name: VRF28
+        vni: 28
+      - name: VRF30
+        vni: 30
+      - name: VRF31
+        vni: 31
+      - name: VRF32
+        vni: 32
+      - name: VRF33
+        vni: 33
+      - name: VRF50
+        vni: 50
+      - name: VRF51
+        vni: 51
+      - name: VRF52
+        vni: 52
+      - name: VRF53
+        vni: 53
+      - name: VRF54
+        vni: 54
+      - name: VRF55
+        vni: 55
+      - name: VRF66
+        vni: 66
+      - name: VRF90
+        vni: 90
+      - name: VRF94
+        vni: 94
+      - name: VRF95
+        vni: 95
+      - name: VRF96
+        vni: 96
+      - name: VRF97
+        vni: 97
+      - name: VRF98
+        vni: 98
+      - name: VRF99
+        vni: 99
+      - name: VRF226
+        vni: 226
+      - name: VRF227
+        vni: 227
+      - name: VRF234
+        vni: 234
+      - name: VRF261
+        vni: 261

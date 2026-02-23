@@ -1,0 +1,17 @@
+---
+type: spine
+
+spine:
+  defaults:
+    platform: vEOS
+    loopback_ipv4_pool: 10.255.0.0/27
+    bgp_as: 65100
+  nodes:
+    - name: dc1-spine1
+      id: 1
+      mgmt_ip: 192.168.100.5/24
+
+    - name: dc1-spine2
+      id: 2
+      mgmt_ip: 192.168.100.6/24
+
